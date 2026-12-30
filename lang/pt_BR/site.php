@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'description' => 'Engenheiro de software full stack em Curitiba. Sistemas web, APIs e integrações com PHP, Laravel, TypeScript e React.',
+    'role' => 'Engenheiro de software full stack',
+    'intro' => 'Construo sistemas que fazem empresas funcionar: ferramentas internas, APIs e integrações, principalmente com Laravel, TypeScript e React.',
+    'place' => 'Curitiba, Brasil (UTC−3). Aberto a trabalho remoto internacional.',
+    'nav' => ['label' => 'Principal', 'projects' => 'Projetos', 'about' => 'Sobre'],
+    'skip' => 'Ir para o conteúdo',
+    'language' => 'English',
+    'read' => 'Ler sobre o projeto',
+    'source' => 'Código no GitHub',
+    'next' => 'Próximo projeto',
+    'problem' => 'O problema',
+    'solution' => 'O que faz',
+    'decisions' => 'Decisões que vale explicar',
+    'limits' => 'O que não faz',
+    'about' => [
+        'title' => 'Sobre mim',
+        'photo' => 'Brayan junto a uma grade acima da água, com morros ao fundo',
+        'body' => [
+            'Sou engenheiro full stack, com mais afinidade com o backend. Gosto da parte em que uma regra de negócio vaga vira algo que o software consegue garantir.',
+            'Meu trabalho profissional inclui um produto de automação de WhatsApp na plataforma oficial, um painel de Meta Ads e ferramentas para gerenciar conteúdo do Instagram. Esse código pertence às empresas, então os projetos daqui são públicos, com o código aberto.',
+        ],
+        'skills' => 'Com o que trabalho',
+        'areas' => [
+            'Backend' => 'PHP, Laravel, Node.js, TypeScript, APIs REST',
+            'Frontend' => 'React, Vue, TypeScript',
+            'Mobile' => 'React Native, Expo',
+            'Dados' => 'MySQL, PostgreSQL, Redis, Prisma',
+            'Integrações' => 'APIs Graph e Marketing da Meta, Instagram, WhatsApp Business Platform, APIs de IA',
+            'Entrega' => 'Git, Docker, GitHub Actions, testes automatizados',
+        ],
+        'education' => 'Formação',
+        'degree' => 'Engenharia de Software, UniBrasil Centro Universitário (2022–2026)',
+        'paper' => 'Coautor de um artigo sobre agentes de IA para microempreendedores no WhatsApp Business',
+        'contact' => 'Contato',
+        'contact_text' => 'O melhor caminho para falar comigo é o LinkedIn.',
+    ],
+    'not_found' => ['title' => 'Esta página não existe', 'action' => 'Ver os projetos'],
+];

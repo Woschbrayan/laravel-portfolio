@@ -1,0 +1,41 @@
+<?php
+
+return [
+    'description' => 'Full-stack software engineer in Curitiba, Brazil. Web systems, APIs and integrations with PHP, Laravel, TypeScript and React.',
+    'role' => 'Full-stack software engineer',
+    'intro' => 'I build systems that businesses run on: internal tools, APIs and integrations, mostly with Laravel, TypeScript and React.',
+    'place' => 'Curitiba, Brazil (UTC−3). Open to international remote work.',
+    'nav' => ['label' => 'Main', 'projects' => 'Projects', 'about' => 'About'],
+    'skip' => 'Skip to content',
+    'language' => 'Português',
+    'read' => 'Read about it',
+    'source' => 'Source code on GitHub',
+    'next' => 'Next project',
+    'problem' => 'The problem',
+    'solution' => 'What it does',
+    'decisions' => 'Decisions worth explaining',
+    'limits' => 'What it does not do',
+    'about' => [
+        'title' => 'About me',
+        'photo' => 'Brayan by a railing above the water, with hills behind',
+        'body' => [
+            'I am a full-stack engineer with a backend leaning. I like the part of the work where a vague business rule becomes something the software can enforce.',
+            'My professional work includes a WhatsApp automation product on the official Business Platform, a dashboard for Meta Ads, and tools for managing Instagram content. That code belongs to the companies, so the projects here are public ones, with their source open.',
+        ],
+        'skills' => 'What I work with',
+        'areas' => [
+            'Backend' => 'PHP, Laravel, Node.js, TypeScript, REST APIs',
+            'Frontend' => 'React, Vue, TypeScript',
+            'Mobile' => 'React Native, Expo',
+            'Data' => 'MySQL, PostgreSQL, Redis, Prisma',
+            'Integrations' => 'Meta Graph and Marketing APIs, Instagram, WhatsApp Business Platform, AI APIs',
+            'Delivery' => 'Git, Docker, GitHub Actions, automated tests',
+        ],
+        'education' => 'Education',
+        'degree' => 'Software Engineering, UniBrasil Centro Universitário (2022–2026)',
+        'paper' => 'Co-author of a paper on AI agents for microentrepreneurs using WhatsApp Business (in Portuguese)',
+        'contact' => 'Contact',
+        'contact_text' => 'The best way to reach me is LinkedIn.',
+    ],
+    'not_found' => ['title' => 'This page does not exist', 'action' => 'See the projects'],
+];
