@@ -19,8 +19,8 @@ An early personal portfolio project built with PHP and Laravel. The application 
 ## Local development
 
 ```bash
-git clone https://github.com/Woschbrayan/FirstPortifolio.git
-cd FirstPortifolio
+git clone https://github.com/Woschbrayan/laravel-portfolio.git
+cd laravel-portfolio
 composer install
 cp .env.example .env
 php artisan key:generate
